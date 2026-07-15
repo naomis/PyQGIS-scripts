@@ -1,0 +1,7 @@
+Les problèmes liés à mon script de restructuration:
+- Les groupes et la structure en général se crée bien
+- le problème réside dans ce qui est enregistré dans les nouvelles couches
+Pour les différents types de fichiers:
+- Shapefile : Ok
+- Raster : Ok
+- Table : Galère 
